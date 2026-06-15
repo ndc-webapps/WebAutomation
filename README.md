@@ -17,8 +17,15 @@ AutoPilot QA is a low-code / no-code **web test automation** tool inspired by Tr
 
 ## Run locally
 
+### Prerequisite: Node.js
+Install **Node.js (LTS or newer)** once per machine — it includes `npm`.
+- Download from https://nodejs.org, **or**
+- On a corporate/work laptop, install it from your **company software portal** (e.g. "Node.js Foundation – Node.js 24.x").
+
+Verify in a terminal: `node -v` and `npm -v` should both print a version.
+
 ### One-click (Windows)
-Double-click **`start-app.bat`**. First run installs dependencies + the Chromium engine, builds, serves, and opens your browser at http://127.0.0.1:3000. Use **`start-dev.bat`** while editing code (auto-reload).
+With Node.js installed, double-click **`start-app.bat`**. First run installs dependencies + the Chromium engine, builds, serves, and opens your browser at http://127.0.0.1:3000. Use **`start-dev.bat`** while editing code (auto-reload).
 
 ### Manual
 ```bash
